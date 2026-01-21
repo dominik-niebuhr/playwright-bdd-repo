@@ -1,0 +1,17 @@
+{
+  "name": "monorepo-root",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "shared",
+    "test-project"
+  ],
+  "scripts": {
+    "test": "npm run test -w test-project"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "playwright-bdd": "^8.4.2"
+  }
+}
